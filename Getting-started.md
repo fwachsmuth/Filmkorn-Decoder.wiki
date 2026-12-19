@@ -13,7 +13,9 @@ Open **Project Settings** with **Shift–9** or click the little gear icon at th
 ![Loading the Filmkorn preset for an 18 fps 4K scan in Resolve Studio](img/010-project-presets-menu.png)
 
 > [!IMPORTANT]
-> If you scanned with firmware 1.0.0 or earlier, use the **Filmkorn DNG Tool** to fix the `ColorMatrix` tags before importing your DNGs. You only need to do this once per old scan. Keep a backup of the originals.
+> If you scanned with Filmkorn Raw Scanner firmware 1.0.0 or earlier, use the **Filmkorn DNG Tool** to correct the color tags before importing your DNGs. You only need to do this once per scan.
+>
+> [Mac (Apple silicon, ZIP)](https://github.com/fwachsmuth/Filmkorn-Raw-Scanner/releases/download/dng-tool-v0.1.2/Filmkorn-DNG-Tool-macOS.zip) · [Windows x64](https://github.com/fwachsmuth/Filmkorn-Raw-Scanner/releases/download/dng-tool-v0.1.2/Filmkorn-DNG-Tool-Windows-x64.exe) · [Windows ARM64](https://github.com/fwachsmuth/Filmkorn-Raw-Scanner/releases/download/dng-tool-v0.1.2/Filmkorn-DNG-Tool-Windows-ARM64.exe) · [Windows x86](https://github.com/fwachsmuth/Filmkorn-Raw-Scanner/releases/download/dng-tool-v0.1.2/Filmkorn-DNG-Tool-Windows-x86.exe)
 
 ### If you use another scanner
 
