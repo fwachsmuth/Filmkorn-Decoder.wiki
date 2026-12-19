@@ -1,0 +1,1 @@
+Filmkorn Decoder turns scanned negatives into positives in DaVinci Resolve. Set up the whole roll once, then grade each scene individually.
